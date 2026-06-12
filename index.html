@@ -5,6 +5,11 @@
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="stylesheet" href="./assets/css/bootstrap.min.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="./assets/image/logoUrbanNest.svg"
+      type="image/x-icon"
+    />
     <!-- fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,9 +26,14 @@
   <body>
     <main>
       <!-- MENU -->
-      <header class="bg-[#0D1321]  p-3">
-        <i class="ri-menu-line text-[30px] text-[#FFEDDF] min-[900px]:hidden"></i>
-        <div id="MobileMenu" class="flex justify-content-around items-center max-[900px]:hidden">
+      <header class="bg-[#0D1321] p-3">
+        <i
+          class="ri-menu-line text-[30px] text-[#FFEDDF] min-[900px]:hidden"
+        ></i>
+        <div
+          id="MobileMenu"
+          class="flex justify-content-around items-center max-[900px]:hidden"
+        >
           <ul class="flex space-x-10">
             <li class="text-[#FFEDDF] cursor-pointer mt-3">Home</li>
             <li class="text-[#FFEDDF] cursor-pointer mt-3">Offers</li>
@@ -54,7 +64,24 @@
           </div>
         </div>
       </header>
-      
+      <!-- HERO -->
+      <section class="hero container flex justify-center items-center mt-10 max-[900px]:flex-wrap">
+        <!-- Bg-text -->
+        <div class="w-50">
+          <h1>welcome to UrbanNest</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. In
+            praesentium consequatur eaque. Possimus, asperiores itaque
+            laboriosam optio explicabo maxime sed qui veritatis neque eaque
+            incidunt recusandae eos, quia voluptas aliquam quae ad quis soluta
+            deleniti unde quisquam ratione odit. Aliquid ipsam itaque quaerat
+            quisquam accusantium modi ullam voluptatibus ea iusto?
+          </p>
+          <button class="btn-secondy">Get Started</button>
+        </div>
+        <!-- Bg-img -->
+        <img width="500" src="./assets/image/grid-hero.png" alt="" />
+      </section>
     </main>
     <script type="module" src="./assets/js/app.js"></script>
     <script src="./assets/js/bootstrap.min.js"></script>

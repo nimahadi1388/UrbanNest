@@ -1,16 +1,63 @@
+/* FIRST CONFIGURE */
 @import "tailwindcss";
-body{
-    font-family: 'Inter' !important;
+* {
+  box-sizing: border-box !important;
+  text-decoration: none !important;
 }
-h1,h2,h3,h4{
-    font-family: 'Playfair Display' !important;
+body {
+  font-family: "Inter" !important;
+  background: #ffeddf !important;
 }
-header ul li {
-    transition: all .2s ease;
-    &:hover{
-        color: #C5D86D;
-        text-shadow: 
-        0 0 2px #C5D86D,
-        1px 1px 2px #C5D86D;
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Playfair Display" !important;
+  font-size: 50px !important;
+}
+.btn-main {
+  transition: all 0.2s ease;
+  background-color: #c5d86d;
+  padding: 6px 15px;
+  color: #0d1321;
+  border-radius: 40px;
+  &:hover {
+      filter: brightness(85%);
     }
+}
+.btn-secondy{
+    background-color: #86615C;
+    transition: all 0.2s ease;
+    padding: 6px 15px;
+    color: #c5d86d;
+    border-radius: 40px;
+    &:hover {
+        filter: brightness(85%);
+      }
+
+}
+/* MENU STYLE */
+header ul li {
+  transition: all 0.2s ease;
+  &:hover {
+    color: #c5d86d;
+    text-shadow:
+      0 0 2px #c5d86d,
+      1px 1px 2px #c5d86d;
+  }
+}
+/* HERO STYLE */
+/* OFFER STYLE */
+.offer {
+  background: linear-gradient(135deg, #0d1321, #86615c);
+}
+/* RESPONSIVE */
+
+@media only screen and (max-width:900px) {
+        h1,h2,h3,h4{
+            font-size: 35px !important;
+        }
+        p{
+            font-size: 14px !important;
+        }
 }
