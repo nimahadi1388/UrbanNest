@@ -16,9 +16,8 @@ h4 {
   font-family: "Playfair Display" !important;
 }
 
-h1,
-h2 {
-  font-size: 50px !important;
+h1 {
+  font-size: 3rem !important;
 }
 .btn-main {
   transition: all 0.2s ease;
@@ -38,6 +37,20 @@ h2 {
   border-radius: 40px;
   &:hover {
     filter: brightness(85%);
+  }
+}
+.title-sections{
+  .line-1{
+    background-color: #0d1321;
+    width: 30%;
+    height: 1px;
+    display: inline-block;
+  }
+  .line-2{
+    background-color: #0d1321;
+    width: 90%;
+    height: 1px;
+    display: inline-block;
   }
 }
 /* MENU STYLE */
