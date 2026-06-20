@@ -156,53 +156,246 @@
           <h3 class="h2 px-3 text-center">Places</h3>
           <div class="lines line-2"></div>
         </div>
-        <!-- Grid -->
-        <div class="grid grid-cols-2 grid-rows-2 container">
-          <!-- Filter -->
-          <div
-            class="filter bg-white col-span-2 row-span-2 col-start-1 w-25 p-4 rounded-5"
-          >
-            <!-- TitleFilter -->
-            <div
-              class="flex items-center text-center container title-in-sections py-3"
-            >
-              <div class="lines line-1"></div>
-              <h3 class="h3 px-3">Places</h3>
-              <div class="lines line-2"></div>
-            </div>
-            <div class="mx-auto my-0">
-              <h4>properties:</h4>
-              <div class="mt-1">
-                <button class="btn-item">Wifi</button>
-                <button class="btn-item">Charger</button>
-                <button class="btn-item">Library</button>
-                <button class="btn-item">Quiet</button>
-                <button class="btn-item">Clean</button>
+        <!-- PARENT PLACES SECTION -->
+        <div class="sm:w-full container">
+          <!-- SEARCH BOX & FILTER -->
+          <div class="relative">
+            <div class="relative">
+              <input
+                class="w-full px-5 py-2.5 bg-white rounded-5"
+                type="text"
+                id="searchBox"
+                placeholder="search a place..."
+              />
+              <i
+                class="ri-search-line px-2 py-1 absolute left-1 top-1 text-[#ffeddf] rounded-circle text-xl bg-[#0D1321] cursor-pointer transition hover:bg-[#ffffff] hover:text-[#0D1321]"
+              ></i>
+              <i
+                class="filter-btn ri-filter-2-line cursor-pointer text-[#0d1321] text-4xl right-2 absolute top-1"
+              ></i>
+              <!-- ADVANCE FILTER -->
+              <div class="Advanced-filter absolute bg-white top-15 p-4 w-70 rounded-4">
+                <!-- TITLE FILTER -->
+                <div class="title-in-sections flex justify-center items-center">
+                  <div class="line-1"></div>
+                  <h3 class="px-3 mt-1">Filter</h3>
+                  <div class="line-2"></div>
+                </div>
+                <!-- PROPERTIES SECTION -->
+                <div>
+                  <!-- PROPERTIES -->
+                  <div>
+                    <h4>Properties:</h4>
+                    <button class="btn-item">Wifi</button>
+                    <button class="btn-item">Charger</button>
+                    <button class="btn-item">Quiet</button>
+                    <button class="btn-item">Library</button>
+                    <button class="btn-item">Self-service</button>
+                    <button class="btn-item">cozy</button>
+                  </div>
+                  <hr />
+                  <!-- ADDRESS -->
+                  <div class="mt-2">
+                    <h4>Address:</h4>
+                    <select class="form-select">
+                      <option selected>Select a city</option>
+                      <option value="Tehran">Tehran</option>
+                      <option value="Karaj">Karaj</option>
+                      <option value="Qazvin">Qazvin</option>
+                      <option value="Rasht">Rasht</option>
+                    </select>
+                  </div>
+                  <hr />
+                  <!-- RATE -->
+                  <div class="mt-2">
+                    <h4>Rate:</h4>
+                    <button class="border rounded-2 px-2 border-[#0d1321]">
+                      <i class="ri-star-fill text-[#c5d86d]"></i> 1
+                    </button>
+                    <button class="border rounded-2 px-2 border-[#0d1321]">
+                      <i class="ri-star-fill text-[#c5d86d]"></i> 2
+                    </button>
+                    <button class="border rounded-2 px-2 border-[#0d1321]">
+                      <i class="ri-star-fill text-[#c5d86d]"></i> 3
+                    </button>
+                    <button class="border rounded-2 px-2 border-[#0d1321]">
+                      <i class="ri-star-fill text-[#c5d86d]"></i> 4
+                    </button>
+                    <button class="border rounded-2 px-2 border-[#0d1321]">
+                      <i class="ri-star-fill text-[#c5d86d]"></i> 5
+                    </button>
+                  </div>
+                  <hr>
+                  <!-- SORT BY -->
+                   <div>
+                    <h4>Sort by</h4>
+                    <select class="form-select">
+                      <option selected>Default</option>
+                      <option selected>Top rate</option>
+                      <option selected>Recommended</option>
+                    </select>
+                   </div>
+                </div>
               </div>
             </div>
-            <hr />
-            <div>
-              <h4>Address:</h4>
-              <select class="form-select">
-                <option selected>select a city</option>
-                <option>Tehran</option>
-                <option>Rasht</option>
-                <option>Karaj</option>
-                <option>Qazvin</option>
-              </select>
+          </div>
+          <!-- BOXES PLACES -->
+          <div class="flex mt-5 gap-3 justify-around flex-wrap">
+            <div
+              class="box bg-white text-center rounded-5 lg:w-[31%] max-sm:w-full md:w-[45%] pb-4"
+            >
+              <img
+                class="overflow-hidden rounded-top-5"
+                src="./assets/image/box-1.png"
+                alt="box-1"
+              />
+              <h3 class="m-2">Cafe Teria Tehran</h3>
+              <!-- PROPERTIES BOX -->
+              <div class="flex gap-5 justify-center items-center p-4">
+                <div
+                  class="bg-[#afe0ce] rounded-4 p-2 grid place-content-center w-full"
+                >
+                  <p>
+                    <i class="ri-map-pin-line text-xl"></i> Address:
+                    <span>Tehran</span>
+                  </p>
+                  <div class="flex gap-2 mt-3">
+                    <p
+                      class="text-[#0d1321] text-[14px] bg-white px-3 py-0.5 rounded-pill"
+                    >
+                      Wifi
+                    </p>
+                    <p
+                      class="text-[#0d1321] text-[14px] bg-white px-3 py-0.5 rounded-pill"
+                    >
+                      Charger
+                    </p>
+                  </div>
+                </div>
+                <div class="space-y-3">
+                  <div
+                    class="flex bg-[#afe0ce] justify-center items-center min-w-1/4 rounded-pill"
+                  >
+                    <i class="ri-star-fill text-[#0d1321]"></i>
+                    <p class="m-0">4</p>
+                  </div>
+                  <div
+                    class="flex bg-[#afe0ce] justify-center px-1.5 py-0.5 min-w-1/4 items-center rounded-pill"
+                  >
+                    <i class="ri-user-fill text-[#0d1321]"></i>
+                    <p class="m-0">4000</p>
+                  </div>
+                </div>
+              </div>
+              <!-- BUTTON & PRICE -->
+              <div class="flex justify-around items-center">
+                <button class="btn-main w-">Book now</button>
+                <p class="text-xl">1000<span>$</span></p>
+              </div>
             </div>
-            <hr />
-            <div>
-              <h4>Rate:</h4>
-              <i class="ri-star-fill text-[#c5d86d]"></i>
-              <select class="form-select">
-                <option selected>select a rate</option>
-                <option>1</option>
-                <option>2</option>
-                <option>3</option>
-                <option>4</option>
-                <option>5</option>
-              </select>
+            <div
+              class="box bg-white text-center rounded-5 lg:w-[31%] max-sm:w-full md:w-[45%] pb-4"
+            >
+              <img
+                class="overflow-hidden rounded-top-5"
+                src="./assets/image/box-1.png"
+                alt="box-1"
+              />
+              <h3 class="m-2">Cafe Teria Tehran</h3>
+              <!-- PROPERTIES BOX -->
+              <div class="flex gap-5 justify-center items-center p-4">
+                <div
+                  class="bg-[#afe0ce] rounded-4 p-2 grid place-content-center w-full"
+                >
+                  <p>
+                    <i class="ri-map-pin-line text-xl"></i> Address:
+                    <span>Tehran</span>
+                  </p>
+                  <div class="flex gap-2 mt-3">
+                    <p
+                      class="text-[#0d1321] text-[14px] bg-white px-3 py-0.5 rounded-pill"
+                    >
+                      Wifi
+                    </p>
+                    <p
+                      class="text-[#0d1321] text-[14px] bg-white px-3 py-0.5 rounded-pill"
+                    >
+                      Charger
+                    </p>
+                  </div>
+                </div>
+                <div class="space-y-3">
+                  <div
+                    class="flex bg-[#afe0ce] justify-center items-center min-w-1/4 rounded-pill"
+                  >
+                    <i class="ri-star-fill text-[#0d1321]"></i>
+                    <p class="m-0">4</p>
+                  </div>
+                  <div
+                    class="flex bg-[#afe0ce] justify-center px-1.5 py-0.5 min-w-1/4 items-center rounded-pill"
+                  >
+                    <i class="ri-user-fill text-[#0d1321]"></i>
+                    <p class="m-0">4000</p>
+                  </div>
+                </div>
+              </div>
+              <!-- BUTTON & PRICE -->
+              <div class="flex justify-around items-center">
+                <button class="btn-main w-">Book now</button>
+                <p class="text-xl">1000<span>$</span></p>
+              </div>
+            </div>
+            <div
+              class="box bg-white text-center rounded-5 pb-4 lg:w-[31%] max-sm:w-full md:w-[45%]"
+            >
+              <img
+                class="overflow-hidden rounded-top-5"
+                src="./assets/image/box-1.png"
+                alt="box-1"
+              />
+              <h3 class="m-2">Cafe Teria Tehran</h3>
+              <!-- PROPERTIES BOX -->
+              <div class="flex gap-5 justify-center items-center p-4">
+                <div
+                  class="bg-[#afe0ce] rounded-4 p-2 grid place-content-center w-full"
+                >
+                  <p>
+                    <i class="ri-map-pin-line text-xl"></i> Address:
+                    <span>Tehran</span>
+                  </p>
+                  <div class="flex gap-2 mt-3">
+                    <p
+                      class="text-[#0d1321] text-[14px] bg-white px-3 py-0.5 rounded-pill"
+                    >
+                      Wifi
+                    </p>
+                    <p
+                      class="text-[#0d1321] text-[14px] bg-white px-3 py-0.5 rounded-pill"
+                    >
+                      Charger
+                    </p>
+                  </div>
+                </div>
+                <div class="space-y-3">
+                  <div
+                    class="flex bg-[#afe0ce] justify-center items-center min-w-1/4 rounded-pill"
+                  >
+                    <i class="ri-star-fill text-[#0d1321]"></i>
+                    <p class="m-0">4</p>
+                  </div>
+                  <div
+                    class="flex bg-[#afe0ce] justify-center px-1.5 py-0.5 min-w-1/4 items-center rounded-pill"
+                  >
+                    <i class="ri-user-fill text-[#0d1321]"></i>
+                    <p class="m-0">4000</p>
+                  </div>
+                </div>
+              </div>
+              <!-- BUTTON & PRICE -->
+              <div class="flex justify-around items-center">
+                <button class="btn-main w-">Book now</button>
+                <p class="text-xl">1000<span>$</span></p>
+              </div>
             </div>
           </div>
         </div>

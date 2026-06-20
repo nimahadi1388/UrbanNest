@@ -4,11 +4,19 @@
   box-sizing: border-box !important;
   text-decoration: none !important;
 }
+
+html{
+  behavior: smooth;
+}
 body {
   font-family: "Inter" !important;
   background: #ffeddf !important;
+  overflow-x: hidden;
 }
 
+p{
+  margin: 0 !important;
+}
 h1,
 h2,
 h3,
@@ -25,6 +33,7 @@ h1 {
   padding: 6px 15px;
   color: #0d1321;
   border-radius: 40px;
+  margin-top: 10px;
   &:hover {
     filter: brightness(85%);
   }
@@ -35,6 +44,7 @@ h1 {
   padding: 6px 15px;
   color: #c5d86d;
   border-radius: 40px;
+  margin-top: 10px;
   &:hover {
     filter: brightness(85%);
   }
@@ -43,6 +53,7 @@ h1 {
   transition: all .2s ease;
   background-color: #afe0ce;
   border-radius: 50px;
+  margin-top: 10px;
   padding: 2px 22px;
   margin-top: 10px;
   &:hover{
@@ -104,6 +115,17 @@ header ul li {
   }
   .form-select{
     border: 2px solid #0d1321;
+  }
+  #searchBox{
+    transition: all .2s ease;
+    box-shadow: 9px 10px 10px -9px #0D1321;
+    outline: none;
+    &:focus-visible{
+      box-shadow: 9px 10px 10px -5px #0D1321;
+    }
+  }
+  .filter-btn ~ .Advanced-filter{
+    right: -1000px;
   }
 }
 /* RESPONSIVE */
