@@ -5,7 +5,7 @@
   text-decoration: none !important;
 }
 
-html{
+html {
   behavior: smooth;
 }
 body {
@@ -14,7 +14,7 @@ body {
   overflow-x: hidden;
 }
 
-p{
+p {
   margin: 0 !important;
 }
 h1,
@@ -49,14 +49,14 @@ h1 {
     filter: brightness(85%);
   }
 }
-.btn-item{
-  transition: all .2s ease;
+.btn-item {
+  transition: all 0.2s ease;
   background-color: #afe0ce;
   border-radius: 50px;
   margin-top: 10px;
   padding: 2px 22px;
   margin-top: 10px;
-  &:hover{
+  &:hover {
     filter: brightness(95%);
   }
 }
@@ -113,19 +113,35 @@ header ul li {
   .filter {
     box-shadow: 7px 13px 20px -12px #0d1321;
   }
-  .form-select{
+  .form-select {
     border: 2px solid #0d1321;
   }
-  #searchBox{
-    transition: all .2s ease;
-    box-shadow: 9px 10px 10px -9px #0D1321;
+  #searchBox {
+    transition: all 0.2s ease;
+    box-shadow: 9px 10px 10px -9px #0d1321;
     outline: none;
-    &:focus-visible{
-      box-shadow: 9px 10px 10px -5px #0D1321;
+    &:focus-visible {
+      box-shadow: 9px 10px 10px -5px #0d1321;
     }
   }
-  .filter-btn ~ .Advanced-filter{
+  .filter-btn ~ .Advanced-filter {
     right: -1000px;
+  }
+}
+/* CONTACT US STYLE SECTION */
+#ContactUs {
+  p {
+    margin: 25px 10px !important;
+  }
+  .social-media {
+    i {
+      transition: all 0.3s ease;
+      box-shadow: #0d1321 0 0 10px -1px;
+      cursor: pointer;
+      &:hover {
+        box-shadow: #0d1321 0 0 10px 4px;
+      }
+    }
   }
 }
 /* RESPONSIVE */
@@ -145,5 +161,4 @@ header ul li {
   .btn-secondy {
     font-size: 14px !important;
   }
-  
 }
