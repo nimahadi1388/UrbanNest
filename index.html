@@ -35,12 +35,24 @@
           class="flex justify-content-around items-center max-[900px]:hidden"
         >
           <ul class="flex space-x-10">
-            <li class="text-[#FFEDDF] cursor-pointer mt-3">Home</li>
-            <li class="text-[#FFEDDF] cursor-pointer mt-3">Offers</li>
-            <li class="text-[#FFEDDF] cursor-pointer mt-3">About</li>
-            <li class="text-[#FFEDDF] cursor-pointer mt-3">Place</li>
-            <li class="text-[#FFEDDF] cursor-pointer mt-3">Feature</li>
-            <li class="text-[#FFEDDF] cursor-pointer mt-3">Contact us</li>
+            <a href="#Home"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">Home</li></a
+            >
+            <a href="#Offer"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">Offers</li></a
+            >
+            <a href="#AboutUs"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">About</li></a
+            >
+            <a href="#Place"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">Place</li></a
+            >
+            <a href="#Feature"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">Feature</li></a
+            >
+            <a href="#ContactUs"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">Contact us</li></a
+            >
           </ul>
           <div class="flex space-x-4 gap-3">
             <i class="ri-heart-line text-[#FFEDDF] text-[30px]"></i>
@@ -66,6 +78,7 @@
       </header>
       <!-- HERO -->
       <section
+        id="Home"
         class="hero container flex justify-center items-center mt-10 max-[1000px]:flex-col"
       >
         <!-- Bg-text -->
@@ -86,6 +99,7 @@
       </section>
       <!-- OFFER -->
       <section
+        id="Offer"
         class="offer flex items-center justify-between w-75 mx-auto mt-10 mb-0 max-[900px]:flex-wrap"
       >
         <!-- Text-offer -->
@@ -102,7 +116,7 @@
         </div>
       </section>
       <!-- ABOUT-US -->
-      <section>
+      <section id="AboutUs">
         <!-- TITLE -->
         <div class="flex items-center container title-sections mt-5">
           <div class="lines line-1"></div>
@@ -149,7 +163,7 @@
         </div>
       </section>
       <!-- PLACES -->
-      <section class="places">
+      <section id="Place" class="places">
         <!-- TITLE -->
         <div class="flex items-center container title-sections mt-5">
           <div class="lines line-1"></div>
@@ -461,7 +475,9 @@
         <div
           class="flex flex-row-reverse flex-wrap justify-around items-center"
         >
-          <div class="w-[45%] max-md:w-full max-md:mb-10 bg-white p-3 rounded-5 relative">
+          <div
+            class="w-[35%] max-md:w-full max-md:mb-10 bg-white p-3 rounded-5 relative"
+          >
             <div class="title-in-sections flex items-center">
               <div class="line-1 w-50"></div>
               <h2 class="w-full text-center">Contact us</h2>
@@ -509,14 +525,81 @@
             </p>
             <!-- SOCIAL MEDIA SECTION -->
             <div class="social-media space-x-6">
-              <i class="ri-pinterest-line bg-white rounded-circle text-2xl p-2"></i>
-              <i class="ri-twitter-x-line bg-white rounded-circle text-2xl p-2"></i>
-              <i class="ri-instagram-line bg-white rounded-circle text-2xl p-2"></i>
-              <i class="ri-whatsapp-line bg-white rounded-circle text-2xl p-2"></i>
+              <i
+                class="ri-pinterest-line bg-white rounded-circle text-2xl p-2"
+              ></i>
+              <i
+                class="ri-twitter-x-line bg-white rounded-circle text-2xl p-2"
+              ></i>
+              <i
+                class="ri-instagram-line bg-white rounded-circle text-2xl p-2"
+              ></i>
+              <i
+                class="ri-whatsapp-line bg-white rounded-circle text-2xl p-2"
+              ></i>
             </div>
           </div>
         </div>
       </section>
+      <!-- FOOTER -->
+      <footer class="bg-[#0D1321] w-100 p-4 rounded-top-5 mt-25">
+        <div
+          class="flex justify-between items-center max-sm:flex-col mx-auto max-md:justify-center max-sm:text-center min-md:w-4/5"
+        >
+          <div class="w-25">
+            <img
+              class="min-md:w-[30%]"
+              src="./assets/image/logoUrbanNest.svg"
+              alt="logo"
+            />
+            <div class="social-media mt-4 space-x-6">
+              <i
+                class="ri-pinterest-line bg-white rounded-circle text-[18px] p-2"
+              ></i>
+              <i
+                class="ri-twitter-x-line bg-white rounded-circle text-[18px] p-2"
+              ></i>
+              <i
+                class="ri-instagram-line bg-white rounded-circle text-[18px] p-2"
+              ></i>
+              <i
+                class="ri-whatsapp-line bg-white rounded-circle text-[18px] p-2 mr-6"
+              ></i>
+            </div>
+          </div>
+          <div>
+            <h2 class="text-[#ffeddf]">Contact us</h2>
+            <p class="text-[#afe0ce] my-2">
+              Address: <span class="text-[#c5d86d]">Tehran</span>
+            </p>
+            <p class="text-[#afe0ce]">
+              Phone number: <span class="text-[#c5d86d]">021-2345617</span>
+            </p>
+          </div>
+          <div>
+            <h2>Menu</h2>
+            <div>
+              <a href="#"><li>Home</li> </a>
+              <a href="#"><li>Offers</li></a>
+              <a href="#"><li>About</li></a>
+              <a href="#"><li>Place</li></a>
+              <a href="#"><li>Feature</li></a>
+              <a href="#"><li>Contact us</li></a>
+            </div>
+          </div>
+          <div class="flex items-end email-form">
+            <div>
+              <label class="text-[#ffeddf] block">Email:</label>
+              <input
+                class="bg-white px-2 py-1.5 rounded-start-4 block w-full"
+                type="text"
+                placeholder="Enter your email address..."
+              />
+            </div>
+            <button class="btn-main rounded-start-0 px-2 py-1.5">Submit</button>
+          </div>
+        </div>
+      </footer>
     </main>
     <script src="./assets/js/app.js"></script>
     <script src="./assets/js/bootstrap.min.js"></script>
