@@ -26,15 +26,23 @@
   <body>
     <main>
       <!-- MENU -->
-      <header class="bg-[#0D1321] p-3">
-        <i
-          class="ri-menu-line text-[30px] text-[#FFEDDF] min-[900px]:hidden"
-        ></i>
+      <header
+        class="bg-[#0D1321] p-3 max-[900px]:-z-10 min-[900px]:flex min-[900px]:justify-center min-[900px]:items-center"
+      >
         <div
           id="MobileMenu"
-          class="flex justify-content-around items-center max-[900px]:hidden"
+          class="flex justify-around items-center max-[900px]:text-center min-[900px]:space-x-15 max-[900px]:left-0 max-[900px]:w-full max-[900px]:h-full max-[900px]:-top-240 max-[900px]:absolute max-[900px]:flex-col max-[900px]:justify-center max-[900px]:space-y-5 max-[900px]:p-3 max-[900px]:bg-[#0d1321]"
         >
-          <ul class="flex space-x-10">
+          <div class="logo">
+            <img
+              class="w-14 max-sm:w-14"
+              src="./assets/image/logoUrbanNest.svg"
+              alt=""
+            />
+          </div>
+          <ul
+            class="flex space-x-10 max-[900px]:flex-col max-[900px]:text-center"
+          >
             <a href="#Home"
               ><li class="text-[#FFEDDF] cursor-pointer mt-3">Home</li></a
             >
@@ -51,11 +59,12 @@
               ><li class="text-[#FFEDDF] cursor-pointer mt-3">Feature</li></a
             >
             <a href="#ContactUs"
-              ><li class="text-[#FFEDDF] cursor-pointer mt-3">Contact us</li></a
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3 max-[900px]:mr-4">
+                Contact us
+              </li></a
             >
           </ul>
-          <div class="flex space-x-4 gap-3">
-            <i class="ri-heart-line text-[#FFEDDF] text-[30px]"></i>
+          <div class="flex max-[900px]:flex-row space-x-4 gap-3">
             <button
               class="bg-[#C5D86D] hover:brightness-90 transition text-[#0D1321] rounded-pill px-3.5 py-1"
             >
@@ -67,13 +76,17 @@
               Login
             </button>
           </div>
-          <div class="logo">
-            <img
-              class="w-14 max-sm:w-14"
-              src="./assets/image/logoUrbanNest.svg"
-              alt=""
-            />
-          </div>
+        </div>
+        <div
+          class="max-[900px]:flex max-[900px]:justify-between max-[900px]:items-center"
+        >
+          <i
+            id="btnMenu"
+            class="ri-menu-line text-[30px] text-[#FFEDDF] min-[900px]:hidden relative z-3"
+          ></i>
+          <i
+            class="ri-heart-line text-[#FFEDDF] text-[30px] mx-4 relative z-3"
+          ></i>
         </div>
       </header>
       <!-- HERO -->
@@ -189,6 +202,7 @@
               ></i>
               <!-- ADVANCE FILTER -->
               <div
+              id="advanceFilter"
                 class="Advanced-filter absolute bg-white top-15 p-4 w-70 rounded-4"
               >
                 <!-- TITLE FILTER -->

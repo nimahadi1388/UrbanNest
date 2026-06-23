@@ -90,13 +90,18 @@ h1 {
   }
 }
 /* MENU STYLE */
-header ul li {
-  transition: all 0.2s ease;
-  &:hover {
-    color: #c5d86d;
-    text-shadow:
-      0 0 2px #c5d86d,
-      1px 1px 2px #c5d86d;
+header {
+  #MobileMenu {
+    transition: all 0.4s ease;
+  }
+  ul li {
+    transition: all 0.2s ease;
+    &:hover {
+      color: #c5d86d;
+      text-shadow:
+        0 0 2px #c5d86d,
+        1px 1px 2px #c5d86d;
+    }
   }
 }
 /* OFFER STYLE */
@@ -150,7 +155,6 @@ header ul li {
 }
 /* FOOTER STYLE SECTION */
 footer {
-
   h2,
   h3 {
     color: #ffeddf;
@@ -162,7 +166,7 @@ footer {
     &::placeholder {
       color: #0d1321;
     }
-    &:focus-visible{
+    &:focus-visible {
       outline: none;
     }
   }
@@ -184,9 +188,9 @@ footer {
   .btn-secondy {
     font-size: 14px !important;
   }
-  footer{
+  footer {
     line-height: 3rem;
-    .email-form{
+    .email-form {
       line-height: 2rem;
       text-align: left;
     }
