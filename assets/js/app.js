@@ -5,6 +5,9 @@ let btnMenu = document.getElementById("btnMenu");
 let advancedFilter = document.getElementById("advanceFilter");
 let btnFilter = document.getElementById("btnAdvanced");
 let containerPlace = document.getElementById("containerPlace");
+let searchBox = document.getElementById("searchBox");
+let btnSearch = document.getElementById('btnSearch')
+let valSearch = searchBox.value;
 // MenuMobile
 btnMenu.addEventListener("click", () => {
   mobileMenu.classList.toggle("max-[900px]:-top-240");
@@ -21,10 +24,11 @@ btnFilter.addEventListener("click", () => {
   advancedFilter.classList.toggle("right-0");
   advancedFilter.classList.toggle("Advanced-filter");
 });
-placeData.forEach((item) => {
-  containerPlace.innerHTML += `
-      <div
-              class="box bg-white text-center rounded-5 lg:w-[31%] max-sm:w-full md:w-[45%] pb-4"
+function show(listPlace) {
+  containerPlace.innerHTML = listPlace.map(
+    (item) =>
+      `<div
+              class="box bg-white text-center rounded-5 lg:w-[29%] max-sm:w-full md:w-[49%] pb-4"
             >
               <img
                 class="overflow-hidden rounded-top-5"
@@ -77,7 +81,18 @@ placeData.forEach((item) => {
                 </div>
                 <p class="text-xl mt-3">${item.pricePlace}<span>$</span></p>
               </div>
-        </div>
-  `;
-});
+        </div>`,
+  );
+}
+show(placeData);
 // Search
+function clickBtnSearch() {
+  let val = searchBox.value.toLowerCase();
+  let filterPlace = placeData.filter((item) =>
+    item.namePlace.toLowerCase().includes(val),
+  );
+  show(filterPlace);
+}
+
+btnSearch.addEventListener('click',clickBtnSearch)
+searchBox.addEventListener('input',clickBtnSearch)
