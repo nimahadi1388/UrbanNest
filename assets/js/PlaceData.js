@@ -9,7 +9,7 @@ export let placeData = [
     peoplePlace: 1051,
     pricePlace: 3302,
     isLiked: "False",
-    imgPlace: "../image/box-1.png",
+    imgPlace: "./assets/image/box-1.png",
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ export let placeData = [
     peoplePlace: 16564,
     pricePlace: 5319,
     isLiked: "False",
-    imgPlace: "../image/box-2.png",
+    imgPlace: "./assets/image/box-2.png",
   },
   {
     id: 3,
@@ -31,7 +31,7 @@ export let placeData = [
     peoplePlace: 19533,
     pricePlace: 4687,
     isLiked: "False",
-    imgPlace: "../image/box-3.png",
+    imgPlace: "./assets/image/box-3.png",
   },
   {
     id: 4,
@@ -42,7 +42,7 @@ export let placeData = [
     peoplePlace: 16796,
     pricePlace: 2722,
     isLiked: "False",
-    imgPlace: "../image/box-4.png",
+    imgPlace: "./assets/image/box-4.png",
   },
   {
     id: 5,
@@ -53,7 +53,7 @@ export let placeData = [
     peoplePlace: 10615,
     pricePlace: 2919,
     isLiked: "False",
-    imgPlace: "../image/box-5.png",
+    imgPlace: "./assets/image/box-5.png",
   },
   {
     id: 6,
@@ -64,7 +64,7 @@ export let placeData = [
     peoplePlace: 15915,
     pricePlace: 3934,
     isLiked: "False",
-    imgPlace: ".././image/box-6.png",
+    imgPlace: "./assets/image/box-6.png",
   },
   {
     id: 7,
@@ -75,7 +75,7 @@ export let placeData = [
     peoplePlace: 14640,
     pricePlace: 843,
     isLiked: "False",
-    imgPlace: "../image/box-7.png",
+    imgPlace: "./assets/image/box-7.png",
   },
   {
     id: 8,
@@ -86,7 +86,7 @@ export let placeData = [
     peoplePlace: 13334,
     pricePlace: 5828,
     isLiked: "False",
-    imgPlace: "../image/box-8.png",
+    imgPlace: "./assets/image/box-8.png",
   },
   {
     id: 9,
@@ -97,7 +97,7 @@ export let placeData = [
     peoplePlace: 1850,
     pricePlace: 817,
     isLiked: "False",
-    imgPlace: "../image/box-9.png",
+    imgPlace: "./assets/image/box-9.png",
   },
   {
     id: 10,
@@ -108,6 +108,6 @@ export let placeData = [
     peoplePlace: 7625,
     pricePlace: 5604,
     isLiked: "False",
-    imgPlace: "../image/box-10.png",
+    imgPlace: "./assets/image/box-10.png",
   },
 ];
