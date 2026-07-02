@@ -10,6 +10,8 @@ let btnSearch = document.getElementById("btnSearch");
 let valSearch = searchBox.value;
 let propertiesFilter = document.querySelectorAll("#propertiesFilter button");
 let resetBtnFilter = document.getElementById("resetBtnFilter");
+let btnsRate = document.querySelectorAll("#rates button");
+
 // MenuMobile
 btnMenu.addEventListener("click", () => {
   mobileMenu.classList.toggle("max-[900px]:-top-240");
@@ -94,14 +96,12 @@ function clickBtnSearch() {
 btnSearch.addEventListener("click", clickBtnSearch);
 searchBox.addEventListener("input", clickBtnSearch);
 // Filter
-// Functions
 // 1st: filter Properties
 function filterProperties(e) {
   let filterProperties = placeData.filter((item) => {
     return e.target.textContent == item.badgeOne;
   });
   show(filterProperties);
-  console.log(filterProperties);
 }
 propertiesFilter.forEach((btn, index, btns) => {
   btns[index].addEventListener("click", filterProperties);
@@ -117,3 +117,13 @@ resetBtnFilter.addEventListener("click", () => {
     btn.classList.remove(`text-white`);
   });
 });
+// 2nd: Filter Rate
+function filterRates(e) {
+  let filterRate = placeData.filter((item) => {
+    return e.target.textContent == item.ratePlace;
+  });
+  show(filterRate);
+}
+btnsRate.forEach(item=>{
+  item.addEventListener('click',filterRates)
+})
