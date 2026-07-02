@@ -26,6 +26,7 @@ btnFilter.addEventListener("click", () => {
   btnFilter.classList.toggle("ri-filter-2-fill");
   advancedFilter.classList.toggle("right-0");
   advancedFilter.classList.toggle("Advanced-filter");
+  advancedFilter.classList.toggle('block')
 });
 function show(listPlace) {
   containerPlace.innerHTML = listPlace.map(

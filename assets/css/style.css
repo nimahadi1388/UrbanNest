@@ -133,6 +133,7 @@ header {
   .filter-btn ~ .Advanced-filter {
     transition: all 0.8s ease-in-out;
     right: -1000px;
+    display: none !important;
   }
 }
 /* CONTACT US STYLE SECTION */
