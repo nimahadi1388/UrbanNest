@@ -19,7 +19,7 @@ export let placeData = [
     peoplePlace: 1051,
     pricePlace: 3302,
     isLiked: "False",
-    imgPlace: box_1,
+    imgPlace: box_1
   },
   {
     id: 2,
@@ -30,7 +30,7 @@ export let placeData = [
     peoplePlace: 16564,
     pricePlace: 5319,
     isLiked: "False",
-    imgPlace: box_2,
+    imgPlace: box_2
   },
   {
     id: 3,
@@ -41,7 +41,7 @@ export let placeData = [
     peoplePlace: 19533,
     pricePlace: 4687,
     isLiked: "False",
-    imgPlace: box_3,
+    imgPlace: box_3
   },
   {
     id: 4,
@@ -52,7 +52,7 @@ export let placeData = [
     peoplePlace: 16796,
     pricePlace: 2722,
     isLiked: "False",
-    imgPlace: box_4,
+    imgPlace: box_4
   },
   {
     id: 5,
@@ -63,7 +63,7 @@ export let placeData = [
     peoplePlace: 10615,
     pricePlace: 2919,
     isLiked: "False",
-    imgPlace: box_5,
+    imgPlace: box_5
   },
   {
     id: 6,
@@ -74,7 +74,7 @@ export let placeData = [
     peoplePlace: 15915,
     pricePlace: 3934,
     isLiked: "False",
-    imgPlace: box_6,
+    imgPlace: box_6
   },
   {
     id: 7,
@@ -85,7 +85,7 @@ export let placeData = [
     peoplePlace: 14640,
     pricePlace: 843,
     isLiked: "False",
-    imgPlace: box_7,
+    imgPlace: box_7
   },
   {
     id: 8,
@@ -96,7 +96,7 @@ export let placeData = [
     peoplePlace: 13334,
     pricePlace: 5828,
     isLiked: "False",
-    imgPlace: box_8,
+    imgPlace: box_8
   },
   {
     id: 9,
@@ -107,7 +107,7 @@ export let placeData = [
     peoplePlace: 1850,
     pricePlace: 817,
     isLiked: "False",
-    imgPlace: box_9,
+    imgPlace: box_9
   },
   {
     id: 10,
@@ -118,6 +118,6 @@ export let placeData = [
     peoplePlace: 7625,
     pricePlace: 5604,
     isLiked: "False",
-    imgPlace: box_10,
-  },
+    imgPlace: box_10
+  }
 ];

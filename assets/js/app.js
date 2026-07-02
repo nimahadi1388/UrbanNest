@@ -79,8 +79,9 @@ function show(listPlace) {
                 </div>
                 <p class="text-xl mt-3">${item.pricePlace}<span>$</span></p>
               </div>
-        </div>`,
-  );
+        </div>
+        `
+  ).join('');
 }
 show(placeData);
 // Search
