@@ -6,8 +6,10 @@ let advancedFilter = document.getElementById("advanceFilter");
 let btnFilter = document.getElementById("btnAdvanced");
 let containerPlace = document.getElementById("containerPlace");
 let searchBox = document.getElementById("searchBox");
-let btnSearch = document.getElementById('btnSearch')
+let btnSearch = document.getElementById("btnSearch");
 let valSearch = searchBox.value;
+let propertiesFilter = document.querySelectorAll("#propertiesFilter button");
+let resetBtnFilter = document.getElementById("resetBtnFilter");
 // MenuMobile
 btnMenu.addEventListener("click", () => {
   mobileMenu.classList.toggle("max-[900px]:-top-240");
@@ -51,11 +53,6 @@ function show(listPlace) {
                     >
                       ${item.badgeOne}
                     </p>
-                    <p
-                      class="text-[#0d1321] text-[14px] bg-white px-3 py-0.5 rounded-pill"
-                    >
-                      ${item.badgeSecond}
-                    </p>
                   </div>
                 </div>
                 <div class="space-y-3">
@@ -94,5 +91,29 @@ function clickBtnSearch() {
   show(filterPlace);
 }
 
-btnSearch.addEventListener('click',clickBtnSearch)
-searchBox.addEventListener('input',clickBtnSearch)
+btnSearch.addEventListener("click", clickBtnSearch);
+searchBox.addEventListener("input", clickBtnSearch);
+// Filter
+// Functions
+// 1st: filter Properties
+function filterProperties(e) {
+  let filterProperties = placeData.filter((item) => {
+    return e.target.textContent == item.badgeOne;
+  });
+  show(filterProperties);
+  console.log(filterProperties);
+}
+propertiesFilter.forEach((btn, index, btns) => {
+  btns[index].addEventListener("click", filterProperties);
+  btn.addEventListener("click", () => {
+    btn.classList.toggle(`bg-emerald-500!`);
+    btn.classList.toggle(`text-white`);
+  });
+});
+resetBtnFilter.addEventListener("click", () => {
+  show(placeData);
+  propertiesFilter.forEach((btn) => {
+    btn.classList.remove(`bg-emerald-500!`);
+    btn.classList.remove(`text-white`);
+  });
+});
