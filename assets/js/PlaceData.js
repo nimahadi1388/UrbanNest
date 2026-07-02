@@ -1,3 +1,13 @@
+import box_1 from '../../public/box-1.png' 
+import box_2 from '../../public/box-2.png' 
+import box_3 from '../../public/box-3.png' 
+import box_4 from '../../public/box-4.png' 
+import box_5 from '../../public/box-5.png' 
+import box_6 from '../../public/box-6.png' 
+import box_7 from '../../public/box-7.png' 
+import box_8 from '../../public/box-8.png' 
+import box_9 from '../../public/box-9.png' 
+import box_10 from '../../public/box-10.png' 
 export let placeData = [
   {
     id: 1,
@@ -9,7 +19,7 @@ export let placeData = [
     peoplePlace: 1051,
     pricePlace: 3302,
     isLiked: "False",
-    imgPlace: "./assets/image/box-1.png",
+    imgPlace: box_1,
   },
   {
     id: 2,
@@ -20,7 +30,7 @@ export let placeData = [
     peoplePlace: 16564,
     pricePlace: 5319,
     isLiked: "False",
-    imgPlace: "./assets/image/box-2.png",
+    imgPlace: box_2,
   },
   {
     id: 3,
@@ -31,7 +41,7 @@ export let placeData = [
     peoplePlace: 19533,
     pricePlace: 4687,
     isLiked: "False",
-    imgPlace: "./assets/image/box-3.png",
+    imgPlace: box_3,
   },
   {
     id: 4,
@@ -42,7 +52,7 @@ export let placeData = [
     peoplePlace: 16796,
     pricePlace: 2722,
     isLiked: "False",
-    imgPlace: "./assets/image/box-4.png",
+    imgPlace: box_4,
   },
   {
     id: 5,
@@ -53,7 +63,7 @@ export let placeData = [
     peoplePlace: 10615,
     pricePlace: 2919,
     isLiked: "False",
-    imgPlace: "./assets/image/box-5.png",
+    imgPlace: box_5,
   },
   {
     id: 6,
@@ -64,7 +74,7 @@ export let placeData = [
     peoplePlace: 15915,
     pricePlace: 3934,
     isLiked: "False",
-    imgPlace: "./assets/image/box-6.png",
+    imgPlace: box_6,
   },
   {
     id: 7,
@@ -75,7 +85,7 @@ export let placeData = [
     peoplePlace: 14640,
     pricePlace: 843,
     isLiked: "False",
-    imgPlace: "./assets/image/box-7.png",
+    imgPlace: box_7,
   },
   {
     id: 8,
@@ -86,7 +96,7 @@ export let placeData = [
     peoplePlace: 13334,
     pricePlace: 5828,
     isLiked: "False",
-    imgPlace: "./assets/image/box-8.png",
+    imgPlace: box_8,
   },
   {
     id: 9,
@@ -97,7 +107,7 @@ export let placeData = [
     peoplePlace: 1850,
     pricePlace: 817,
     isLiked: "False",
-    imgPlace: "./assets/image/box-9.png",
+    imgPlace: box_9,
   },
   {
     id: 10,
@@ -108,6 +118,6 @@ export let placeData = [
     peoplePlace: 7625,
     pricePlace: 5604,
     isLiked: "False",
-    imgPlace: "./assets/image/box-10.png",
+    imgPlace: box_10,
   },
 ];
