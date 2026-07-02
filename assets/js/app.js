@@ -7,7 +7,6 @@ let btnFilter = document.getElementById("btnAdvanced");
 let containerPlace = document.getElementById("containerPlace");
 let searchBox = document.getElementById("searchBox");
 let btnSearch = document.getElementById("btnSearch");
-let valSearch = searchBox.value;
 let propertiesFilter = document.querySelectorAll("#propertiesFilter button");
 let resetBtnFilter = document.getElementById("resetBtnFilter");
 let btnsRate = document.querySelectorAll("#rates button");

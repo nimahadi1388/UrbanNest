@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="../image/logoUrbanNest.svg"
+      type="image/x-icon"
+    />
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <title>UrabanNest</title>
+  </head>
+  <body class="bgFormPage">
+    <main>
+      <!-- MENU -->
+      <header
+        class="bg-[#0D1321] p-3 max-[900px]:-z-10 min-[900px]:flex min-[900px]:justify-center min-[900px]:items-center"
+      >
+        <div
+          id="MobileMenu"
+          class="flex justify-around items-center max-[900px]:text-center min-[900px]:space-x-15 max-[900px]:left-0 max-[900px]:w-full max-[900px]:h-full max-[900px]:-top-240 max-[900px]:absolute max-[900px]:flex-col max-[900px]:justify-center max-[900px]:space-y-5 max-[900px]:p-3 max-[900px]:bg-[#0d1321]"
+        >
+          <div class="logo">
+            <img
+              class="w-14 max-sm:w-14"
+              src="../image/logoUrbanNest.svg"
+              alt=""
+            />
+          </div>
+          <ul
+            class="flex space-x-10 max-[900px]:flex-col max-[900px]:text-center"
+          >
+            <a href="../../index.html"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">Home</li></a
+            >
+            <a href="#Offer"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">Offers</li></a
+            >
+            <a href="#AboutUs"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">About</li></a
+            >
+            <a href="#Place"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">Place</li></a
+            >
+            <a href="#Feature"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3">Feature</li></a
+            >
+            <a href="#ContactUs"
+              ><li class="text-[#FFEDDF] cursor-pointer mt-3 max-[900px]:mr-4">
+                Contact us
+              </li></a
+            >
+          </ul>
+          <div class="flex max-[900px]:flex-row space-x-4 gap-3">
+            <button
+              class="bg-[#C5D86D] hover:brightness-90 transition text-[#0D1321] rounded-pill px-3.5 py-1"
+            >
+              Sign in
+            </button>
+            <button
+              class="bg-[#86615C] hover:brightness-90 transition text-[#FFEDDF] rounded-pill px-3.5 py-1"
+            >
+              Login
+            </button>
+          </div>
+        </div>
+        <div
+          class="max-[900px]:flex max-[900px]:justify-between max-[900px]:items-center"
+        >
+          <i
+            id="btnMenu"
+            class="ri-menu-line text-[30px] text-[#FFEDDF] min-[900px]:hidden relative z-3"
+          ></i>
+          <i
+            class="ri-heart-line text-[#FFEDDF] text-[30px] mx-4 relative z-3"
+          ></i>
+        </div>
+      </header>
+      <!-- Form -->
+      >
+      <form id="SignInForm" class="grid place-content-center right-0 left-0 h-dvh absolute hidden">
+        <div class="bg-white max-md:min-h-[60dvh] min-h-[50dvh] max-md:w-[95dvw] w-[30dvw] p-3 rounded-[40px]">
+          <div class="title-in-sections flex justify-center items-center">
+            <div class="line-1"></div>
+            <h3 class="px-3 mt-1 w-full max-md:w-[150%] text-center">Sign in</h3>
+            <div class="line-2"></div>
+          </div>
+          <div class="space-y-10">
+            <div>
+                <label class="block text-xl">Firstname:</label>
+                <input class="block text-xl bg-[#afe0ce] focus-visible:outline-none placeholder:text-[#0d1321] text-[#0d1321] py-1 px-3 rounded-pill w-full" type="text" placeholder="Enter your firstname...">
+            </div>
+            <div>
+                <label class="block text-xl">Lastname:</label>
+                <input class="block text-xl bg-[#afe0ce] focus-visible:outline-none placeholder:text-[#0d1321] text-[#0d1321] py-1 px-3 rounded-pill w-full" type="text" placeholder="Enter your lastname...">
+            </div>
+            <div>
+                <label class="block text-xl">Email:</label>
+                <input class="block text-xl bg-[#afe0ce] focus-visible:outline-none placeholder:text-[#0d1321] text-[#0d1321] py-1 px-3 rounded-pill w-full" type="text" placeholder="Enter your email...">
+            </div>
+            <button class="btn-main w-50 mx-auto flex justify-center">Submit</button>
+            <p class="text-center mt-3 text-[#0d1321]">If you did sign in before: <span id="SignInBtn" class="text-[#86615c] cursor-pointer hover:text-[#0d1321]">Login</span></p>
+          </div>
+        </div>
+      </form>
+      <form id="LoginForm" class="grid place-content-center mx-auto right-0 left-0 h-dvh absolute">
+        <div class="bg-white max-md:min-h-[60dvh] min-h-[50dvh] max-md:w-[95dvw] w-[30dvw] p-3 rounded-[40px]">
+          <div class="title-in-sections flex justify-center items-center">
+            <div class="line-1"></div>
+            <h3 class="px-3 mt-1 w-full max-md:w-[150%] text-center">Login</h3>
+            <div class="line-2"></div>
+          </div>
+          <div class="space-y-10">
+            <div>
+                <label class="block text-xl">Username:</label>
+                <input class="block text-xl bg-[#afe0ce] focus-visible:outline-none placeholder:text-[#0d1321] text-[#0d1321] py-1 px-3 rounded-pill w-full" type="text" placeholder="Enter your username...">
+            </div>
+            <div>
+                <label class="block text-xl">Email:</label>
+                <input class="block text-xl bg-[#afe0ce] focus-visible:outline-none placeholder:text-[#0d1321] text-[#0d1321] py-1 px-3 rounded-pill w-full" type="text" placeholder="Enter your email...">
+            </div>
+            <button class="btn-main w-50 mx-auto flex justify-center">Submit</button>
+            <p class="text-center mt-3 text-[#0d1321]">Create new account: <span id="LoginBtn" class="text-[#86615c] cursor-pointer hover:text-[#0d1321]">Sign in</span></p>
+          </div>
+        </div>
+      </form>
+    </main>
+    <script type="module" src="../js/form.js"></script>
+    <script src="../js/bootstrap.min.js"></script>
+  </body>
+</html>

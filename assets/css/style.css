@@ -131,7 +131,7 @@ header {
     }
   }
   .filter-btn ~ .Advanced-filter {
-    transition: all .8s ease-in-out;
+    transition: all 0.8s ease-in-out;
     right: -1000px;
   }
 }
@@ -170,6 +170,17 @@ footer {
       outline: none;
     }
   }
+}
+/* SECOND PAGE: Form */
+/* Form */
+.bgFormPage {
+  background: transparent;
+  background:
+    linear-gradient(180deg, rgba(87, 199, 133, 0) 0%, rgba(13, 19, 33, 1) 100%),
+    url(../image/Bg-login.png) no-repeat !important;
+  background-size: cover !important;
+  width: 100dvw !important;
+  height: 120dvh !important;
 }
 /* RESPONSIVE */
 @media only screen and (max-width: 900px) {
