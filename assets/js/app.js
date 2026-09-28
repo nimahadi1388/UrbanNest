@@ -26,15 +26,17 @@ btnFilter.addEventListener("click", () => {
   btnFilter.classList.toggle("ri-filter-2-fill");
   advancedFilter.classList.toggle("right-0");
   advancedFilter.classList.toggle("Advanced-filter");
-  advancedFilter.classList.toggle('block')
+  advancedFilter.classList.toggle("block");
 });
 function show(listPlace) {
-  containerPlace.innerHTML = listPlace.map(
-    (item) =>
-      `<div
+  containerPlace.innerHTML = listPlace
+    .map(
+      (item) =>
+        `<div
               class="box bg-white text-center rounded-5 lg:w-[29%] max-sm:w-full md:w-[49%] pb-4"
             >
               <img
+              loading="lazy"
                 class="overflow-hidden rounded-top-5"
                 src=${item.imgPlace}
                 alt="box-1"
@@ -81,8 +83,9 @@ function show(listPlace) {
                 <p class="text-xl mt-3">${item.pricePlace}<span>$</span></p>
               </div>
         </div>
-        `
-  ).join('');
+        `,
+    )
+    .join("");
 }
 show(placeData);
 // Search
@@ -125,6 +128,6 @@ function filterRates(e) {
   });
   show(filterRate);
 }
-btnsRate.forEach(item=>{
-  item.addEventListener('click',filterRates)
-})
+btnsRate.forEach((item) => {
+  item.addEventListener("click", filterRates);
+});
